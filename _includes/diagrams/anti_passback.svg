@@ -1,0 +1,21 @@
+<svg class="diagram" viewBox="0 0 900 340" role="img" aria-label="Anti-passback: ورود و خروج باید به ترتیب باشد" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs><marker id="ap-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<text x="450" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">سیستم برای هر کاربر ثبت می‌کند که داخل ناحیه است یا بیرون.</text>
+<rect x="40" y="50" width="420" height="230" rx="16" fill="#dbeafe" stroke="#2f81f7" stroke-width="2"/>
+<text x="250" y="80" text-anchor="middle" font-size="17" font-weight="700" fill="#0b2a55">ناحیه‌ی گروه Anti-passback</text>
+<text x="250" y="104" text-anchor="middle" font-size="13" fill="#0b2a55">(داخل)</text>
+<rect x="452" y="130" width="16" height="90" fill="#6b7280"/>
+<rect x="500" y="120" width="120" height="44" rx="8" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="560" y="147" text-anchor="middle" font-size="14" fill="#0f3d1f" font-weight="600">ریدر Enter</text>
+<rect x="300" y="190" width="120" height="44" rx="8" fill="#fdf2d0" stroke="#d29922"/>
+<text x="360" y="217" text-anchor="middle" font-size="14" fill="#4d3800" font-weight="600">ریدر Exit</text>
+<text x="700" y="104" text-anchor="middle" font-size="13" fill="currentColor">(بیرون)</text>
+<path d="M780,142 L632,142" stroke="#1a7f37" stroke-width="3" fill="none" marker-end="url(#ap-arrow)"/>
+<text x="710" y="132" text-anchor="middle" font-size="13" fill="currentColor">۱. ورود: مجاز</text>
+<path d="M290,212 L160,212" stroke="#d29922" stroke-width="3" fill="none" marker-end="url(#ap-arrow)"/>
+<text x="225" y="250" text-anchor="middle" font-size="13" fill="#0b2a55">۲. خروج: مجاز</text>
+<rect x="500" y="200" width="360" height="110" rx="10" fill="#fde2e1" stroke="#da3633"/>
+<text x="680" y="228" text-anchor="middle" font-size="14" fill="#5c1210" font-weight="700">رد می‌شود:</text>
+<text x="680" y="255" text-anchor="middle" font-size="13" fill="#5c1210">دو ورود پشت سر هم، بدون خروج</text>
+<text x="680" y="280" text-anchor="middle" font-size="13" fill="#5c1210">دو خروج پشت سر هم، بدون ورود</text>
+</svg>

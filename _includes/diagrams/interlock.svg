@@ -1,0 +1,19 @@
+<svg class="diagram" viewBox="0 0 900 300" role="img" aria-label="Interlock: وقتی یک درب گروه باز است، درب دیگر باز نمی‌شود" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs><marker id="il-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<rect x="40" y="40" width="820" height="200" rx="16" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="450" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="currentColor">گروه Interlock (مثال: اتاق سرور و انبار)</text>
+<rect x="560" y="70" width="240" height="140" rx="12" fill="#dcfce7" stroke="#1a7f37" stroke-width="2"/>
+<rect x="640" y="92" width="80" height="100" rx="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
+<path d="M640,92 L690,104 L690,204 L640,192 z" fill="#bbf7d0" stroke="#1a7f37" stroke-width="2"/>
+<text x="680" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#0f3d1f">درب 2: باز</text>
+<rect x="100" y="70" width="240" height="140" rx="12" fill="#fde2e1" stroke="#da3633" stroke-width="2"/>
+<rect x="180" y="92" width="80" height="100" rx="4" fill="#ffffff" stroke="#da3633" stroke-width="2"/>
+<circle cx="220" cy="142" r="22" fill="#da3633"/>
+<rect x="208" y="138" width="24" height="18" rx="3" fill="#ffffff"/>
+<path d="M212,138 v-6 a8,8 0 0 1 16,0 v6" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="220" y="232" text-anchor="middle" font-size="15" font-weight="700" fill="#5c1210">درب 3: باز نمی‌شود</text>
+<line x1="550" y1="140" x2="352" y2="140" stroke="#8b949e" stroke-width="3" marker-end="url(#il-arrow)"/>
+<text x="450" y="128" text-anchor="middle" font-size="14" fill="currentColor">تا درب 2 بسته نشود</text>
+<text x="450" y="166" text-anchor="middle" font-size="14" fill="currentColor">کارت معتبر هم درب 3 را باز نمی‌کند</text>
+<text x="450" y="280" text-anchor="middle" font-size="14" fill="currentColor">در هر لحظه فقط یکی از درب‌های گروه باز است.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg class="diagram" viewBox="0 0 900 420" role="img" aria-label="نمای کلی سیستم Padis Controller" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs><marker id="so-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker></defs>
+<g font-size="14">
+<rect x="680" y="30" width="190" height="64" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="775" y="58" text-anchor="middle" font-weight="700" fill="#2e1065">سرور مرکزی</text>
+<text x="775" y="80" text-anchor="middle" font-size="12" fill="#2e1065">(اختیاری)</text>
+<rect x="680" y="130" width="190" height="64" rx="10" fill="#e5e7eb" stroke="#6b7280"/>
+<text x="775" y="158" text-anchor="middle" font-weight="700" fill="#1f2937">لپ‌تاپ نصاب</text>
+<text x="775" y="180" text-anchor="middle" font-size="12" fill="#1f2937">مرورگر، پورت 5001</text>
+<rect x="430" y="80" width="170" height="64" rx="10" fill="#e5e7eb" stroke="#6b7280"/>
+<text x="515" y="118" text-anchor="middle" font-weight="700" fill="#1f2937">شبکه‌ی LAN</text>
+<rect x="400" y="200" width="230" height="80" rx="12" fill="#2f81f7"/>
+<text x="515" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">برد Master</text>
+<text x="515" y="258" text-anchor="middle" font-size="12" fill="#ffffff">Device ID = 0</text>
+<rect x="400" y="330" width="105" height="60" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="452" y="358" text-anchor="middle" font-weight="700" fill="#0b2a55">Slave 1</text>
+<text x="452" y="378" text-anchor="middle" font-size="11" fill="#0b2a55">ID = 1</text>
+<rect x="525" y="330" width="105" height="60" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="577" y="358" text-anchor="middle" font-weight="700" fill="#0b2a55">Slave 2…7</text>
+<text x="577" y="378" text-anchor="middle" font-size="11" fill="#0b2a55">ID = 2…7</text>
+<rect x="30" y="170" width="300" height="230" rx="12" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="180" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#0f3d1f">درب</text>
+<rect x="50" y="215" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="112" y="240" text-anchor="middle" font-size="12" fill="#0f3d1f">ریدر Wiegand</text>
+<rect x="185" y="215" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="247" y="240" text-anchor="middle" font-size="12" fill="#0f3d1f">قفل (رله)</text>
+<rect x="50" y="265" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="112" y="290" text-anchor="middle" font-size="12" fill="#0f3d1f">سنسور درب (GPIO)</text>
+<rect x="185" y="265" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="247" y="290" text-anchor="middle" font-size="12" fill="#0f3d1f">شستی خروج (GPIO)</text>
+<rect x="50" y="315" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="112" y="340" text-anchor="middle" font-size="12" fill="#0f3d1f">آژیر (رله)</text>
+<rect x="185" y="315" width="125" height="40" rx="8" fill="#ffffff" stroke="#1a7f37"/>
+<text x="247" y="340" text-anchor="middle" font-size="12" fill="#0f3d1f">دتکتور (GPIO)</text>
+<text x="180" y="385" text-anchor="middle" font-size="12" fill="#0f3d1f">هر برد چند درب دارد</text>
+</g>
+<g stroke="#8b949e" stroke-width="2.5" fill="none">
+<line x1="680" y1="62" x2="600" y2="100" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+<line x1="680" y1="162" x2="600" y2="124" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+<line x1="515" y1="144" x2="515" y2="198" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+<line x1="470" y1="280" x2="455" y2="328" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+<line x1="560" y1="280" x2="575" y2="328" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+<line x1="400" y1="240" x2="332" y2="260" marker-end="url(#so-arrow)" marker-start="url(#so-arrow)"/>
+</g>
+</svg>
