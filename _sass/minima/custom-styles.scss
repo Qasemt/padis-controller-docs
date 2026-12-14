@@ -1,0 +1,126 @@
+// The page H1 comes from the Markdown file, so hide minima's own title.
+h1.page-title,
+h1.post-title,
+header.post-header {
+    display: none !important;
+}
+
+body {
+    line-height: 1.9;
+}
+
+.site-header .wrapper {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.site-title {
+    float: none;
+}
+
+.site-version {
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+// Commands, paths and code stay left-to-right inside the RTL page.
+pre,
+code,
+.highlight {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: embed;
+}
+
+ul,
+ol {
+    margin-left: 0;
+    margin-right: 30px;
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+}
+
+th,
+td {
+    text-align: right;
+}
+
+img {
+    border-radius: 6px;
+}
+
+figure {
+    margin: 1.5em 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 0.9em;
+    opacity: 0.75;
+}
+
+// Callout boxes: <div class="callout warning" markdown="1"> ... </div>
+.callout {
+    border-right: 5px solid;
+    border-radius: 6px;
+    padding: 0.8em 1.2em;
+    margin: 1.2em 0;
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+
+    &.note {
+        border-color: #2f81f7;
+        background: rgba(47, 129, 247, 0.08);
+    }
+
+    &.warning {
+        border-color: #d29922;
+        background: rgba(210, 153, 34, 0.1);
+    }
+
+    &.danger {
+        border-color: #da3633;
+        background: rgba(218, 54, 51, 0.1);
+    }
+}
+
+// Chapter status badge on pages that are not finished yet.
+.draft-badge {
+    display: inline-block;
+    padding: 0.1em 0.7em;
+    border-radius: 1em;
+    background: rgba(210, 153, 34, 0.2);
+    font-size: 0.85em;
+}
+
+@media print {
+    .site-header,
+    .site-footer {
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    h1,
+    h2 {
+        page-break-after: avoid;
+    }
+
+    figure,
+    table,
+    .callout {
+        page-break-inside: avoid;
+    }
+
+    h1 {
+        page-break-before: always;
+    }
+}

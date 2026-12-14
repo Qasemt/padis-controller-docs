@@ -1,0 +1,7 @@
+// Loaded before minima's defaults, so plain assignment wins over `!default`.
+
+// Wide tables (wiring, settings) need more room than minima's 800px column.
+$content-width: 1140px;
+
+$base-font-family: "Vazirmatn", -apple-system, "Segoe UI", Tahoma, sans-serif;
+$code-font-family: "Menlo", "Consolas", "Liberation Mono", monospace;
