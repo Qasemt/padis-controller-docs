@@ -1,0 +1,34 @@
+<svg class="diagram" viewBox="0 0 900 470" role="img" aria-label="ترتیب اولویت فرمان‌های درب" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs>
+<marker id="pl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+</defs>
+<line x1="75" y1="432" x2="75" y2="56" stroke="#8b949e" stroke-width="3" marker-end="url(#pl-arrow)"/>
+<text x="75" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">اولویت بیشتر</text>
+<text x="75" y="455" text-anchor="middle" font-size="14" fill="currentColor">اولویت کمتر</text>
+<g font-size="16">
+<rect x="160" y="20" width="720" height="44" rx="8" fill="#fde2e1" stroke="#da3633"/>
+<text x="860" y="48" text-anchor="start" fill="#5c1210" font-weight="700">۱. حریق</text>
+<text x="180" y="48" text-anchor="end" fill="#5c1210" font-size="13">دتکتور حریق (Fire)</text>
+<rect x="160" y="72" width="720" height="44" rx="8" fill="#fde9d8" stroke="#d1631c"/>
+<text x="860" y="100" text-anchor="start" fill="#5a2600" font-weight="700">۲. دود</text>
+<text x="180" y="100" text-anchor="end" fill="#5a2600" font-size="13">دتکتور دود (Smoke)</text>
+<rect x="160" y="124" width="720" height="44" rx="8" fill="#fdf2d0" stroke="#d29922"/>
+<text x="860" y="152" text-anchor="start" fill="#4d3800" font-weight="700">۳. باز کردن همه‌ی درب‌ها</text>
+<text x="180" y="152" text-anchor="end" fill="#4d3800" font-size="13">صفحه‌ی اضطراری (Open All)</text>
+<rect x="160" y="176" width="720" height="44" rx="8" fill="#fdf2d0" stroke="#d29922"/>
+<text x="860" y="204" text-anchor="start" fill="#4d3800" font-weight="700">۴. قفل اضطراری</text>
+<text x="180" y="204" text-anchor="end" fill="#4d3800" font-size="13">صفحه‌ی اضطراری (Lockdown)</text>
+<rect x="160" y="228" width="720" height="44" rx="8" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="860" y="256" text-anchor="start" fill="#0b2a55" font-weight="700">۵. سناریو</text>
+<text x="180" y="256" text-anchor="end" fill="#0b2a55" font-size="13">اقدامات سناریوهای عادی</text>
+<rect x="160" y="280" width="720" height="44" rx="8" fill="#e5e7eb" stroke="#6b7280"/>
+<text x="860" y="308" text-anchor="start" fill="#1f2937" font-weight="700">۶. دسترسی عادی</text>
+<text x="180" y="308" text-anchor="end" fill="#1f2937" font-size="13">کارت، کنترل دستی، API</text>
+<rect x="160" y="332" width="720" height="44" rx="8" fill="#e5e7eb" stroke="#6b7280"/>
+<text x="860" y="360" text-anchor="start" fill="#1f2937" font-weight="700">۷. قفل با تقویم درب</text>
+<text x="180" y="360" text-anchor="end" fill="#1f2937" font-size="13">Calendar Close</text>
+<rect x="160" y="384" width="720" height="44" rx="8" fill="#e5e7eb" stroke="#6b7280"/>
+<text x="860" y="412" text-anchor="start" fill="#1f2937" font-weight="700">۸. باز با تقویم درب</text>
+<text x="180" y="412" text-anchor="end" fill="#1f2937" font-size="13">Calendar Open</text>
+</g>
+</svg>

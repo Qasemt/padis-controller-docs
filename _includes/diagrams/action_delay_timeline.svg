@@ -1,0 +1,33 @@
+<svg class="diagram" viewBox="0 0 900 300" role="img" aria-label="خط زمانی تأخیر اقدامات" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs>
+<marker id="tl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+</defs>
+<!-- Time runs right to left: t=0 at x=700, 60 px per second, t=10 at x=100 -->
+<g font-size="15" fill="currentColor">
+<text x="880" y="72" text-anchor="start" font-weight="600">آژیر</text>
+<text x="880" y="92" text-anchor="start" font-size="12">تأخیر ۰</text>
+<text x="880" y="142" text-anchor="start" font-weight="600">خروجی دیجیتال</text>
+<text x="880" y="162" text-anchor="start" font-size="12">تأخیر ۰</text>
+<text x="880" y="212" text-anchor="start" font-weight="600">باز کردن درب</text>
+<text x="880" y="232" text-anchor="start" font-size="12">تأخیر ۵</text>
+</g>
+<rect x="100" y="58" width="600" height="38" rx="6" fill="#fde2e1" stroke="#da3633"/>
+<text x="400" y="83" text-anchor="middle" font-size="14" fill="#5c1210">از ثانیه‌ی ۰ تا پایان سناریو</text>
+<rect x="100" y="128" width="600" height="38" rx="6" fill="#fdf2d0" stroke="#d29922"/>
+<text x="400" y="153" text-anchor="middle" font-size="14" fill="#4d3800">از ثانیه‌ی ۰ تا پایان سناریو</text>
+<rect x="100" y="198" width="300" height="38" rx="6" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="250" y="223" text-anchor="middle" font-size="14" fill="#0f3d1f">از ثانیه‌ی ۵</text>
+<line x1="700" y1="40" x2="700" y2="250" stroke="#2f81f7" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#2f81f7">شروع سناریو</text>
+<line x1="720" y1="262" x2="90" y2="262" stroke="#8b949e" stroke-width="2" marker-end="url(#tl-arrow)"/>
+<g font-size="13" fill="currentColor" text-anchor="middle">
+<text x="700" y="284">۰</text>
+<text x="580" y="284">۲</text>
+<text x="460" y="284">۴</text>
+<text x="400" y="284">۵</text>
+<text x="340" y="284">۶</text>
+<text x="220" y="284">۸</text>
+<text x="100" y="284">۱۰</text>
+</g>
+<text x="60" y="267" text-anchor="middle" font-size="13" fill="currentColor">ثانیه</text>
+</svg>

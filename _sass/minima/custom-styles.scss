@@ -1,5 +1,6 @@
 // The page H1 comes from the Markdown file, so hide minima's own title.
 h1.page-title,
+h1.page-heading,
 h1.post-title,
 header.post-header {
     display: none !important;
@@ -40,8 +41,15 @@ ol {
 }
 
 table {
-    display: block;
-    overflow-x: auto;
+    width: 100%;
+}
+
+// Narrow screens: scroll wide tables instead of squeezing them.
+@media screen and (max-width: 800px) {
+    table {
+        display: block;
+        overflow-x: auto;
+    }
 }
 
 th,

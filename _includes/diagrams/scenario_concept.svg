@@ -1,0 +1,55 @@
+<svg class="diagram" viewBox="0 0 900 400" role="img" aria-label="ساختار سناریو: راه‌انداز، سناریو، اقدامات" style="direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<defs>
+<marker id="sc-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/></marker>
+</defs>
+<text x="770" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">۱. راه‌انداز</text>
+<text x="450" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">۲. سناریو</text>
+<text x="130" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">۳. اقدامات</text>
+<g font-size="15">
+<rect x="660" y="50" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="770" y="78" text-anchor="middle" fill="#0b2a55" font-weight="600">ورودی سنسور</text>
+<text x="770" y="100" text-anchor="middle" fill="#0b2a55" font-size="13">Sensor Input</text>
+<rect x="660" y="132" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="770" y="160" text-anchor="middle" fill="#0b2a55" font-weight="600">دستی</text>
+<text x="770" y="182" text-anchor="middle" fill="#0b2a55" font-size="13">Manual Trigger</text>
+<rect x="660" y="214" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="770" y="242" text-anchor="middle" fill="#0b2a55" font-weight="600">تردد معتبر</text>
+<text x="770" y="264" text-anchor="middle" fill="#0b2a55" font-size="13">Valid Attendance</text>
+<rect x="660" y="296" width="220" height="64" rx="10" fill="#dbeafe" stroke="#2f81f7"/>
+<text x="770" y="324" text-anchor="middle" fill="#0b2a55" font-weight="600">تردد نامعتبر</text>
+<text x="770" y="346" text-anchor="middle" fill="#0b2a55" font-size="13">Invalid Attendance</text>
+</g>
+<g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#sc-arrow)">
+<path d="M660,82 C590,82 590,205 526,205"/>
+<path d="M660,164 C600,164 600,205 526,205"/>
+<path d="M660,246 C600,246 600,205 526,205"/>
+<path d="M660,328 C590,328 590,205 526,205"/>
+</g>
+<rect x="374" y="160" width="152" height="90" rx="14" fill="#2f81f7"/>
+<text x="450" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">سناریو</text>
+<text x="450" y="226" text-anchor="middle" font-size="13" fill="#ffffff">فعال + ذخیره‌شده</text>
+<g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#sc-arrow)">
+<path d="M374,205 C310,205 310,74 246,74"/>
+<path d="M374,205 C320,205 320,142 246,142"/>
+<path d="M374,205 L246,210"/>
+<path d="M374,205 C320,205 320,278 246,278"/>
+<path d="M374,205 C310,205 310,346 246,346"/>
+</g>
+<g font-size="15">
+<rect x="20" y="48" width="220" height="52" rx="10" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="130" y="72" text-anchor="middle" fill="#0f3d1f" font-weight="600">باز کردن درب</text>
+<text x="130" y="91" text-anchor="middle" fill="#0f3d1f" font-size="12">Open Door</text>
+<rect x="20" y="116" width="220" height="52" rx="10" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="130" y="140" text-anchor="middle" fill="#0f3d1f" font-weight="600">قفل کردن درب</text>
+<text x="130" y="159" text-anchor="middle" fill="#0f3d1f" font-size="12">Lock Door</text>
+<rect x="20" y="184" width="220" height="52" rx="10" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="130" y="208" text-anchor="middle" fill="#0f3d1f" font-weight="600">آژیر</text>
+<text x="130" y="227" text-anchor="middle" fill="#0f3d1f" font-size="12">Trigger Alarm</text>
+<rect x="20" y="252" width="220" height="52" rx="10" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="130" y="276" text-anchor="middle" fill="#0f3d1f" font-weight="600">خروجی دیجیتال</text>
+<text x="130" y="295" text-anchor="middle" fill="#0f3d1f" font-size="12">Set Digital Output</text>
+<rect x="20" y="320" width="220" height="52" rx="10" fill="#dcfce7" stroke="#1a7f37"/>
+<text x="130" y="344" text-anchor="middle" fill="#0f3d1f" font-weight="600">ثبت رویداد</text>
+<text x="130" y="363" text-anchor="middle" fill="#0f3d1f" font-size="12">Log Event</text>
+</g>
+</svg>
