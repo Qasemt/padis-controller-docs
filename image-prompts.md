@@ -38,6 +38,7 @@ Shared style line (end of every prompt):
 | 5 | `ch08_config.webp` | 8. Devices | Done |
 | 6 | `ch12_emergency.webp` | 12. Scenarios | Done |
 | 7 | `ch12_automation.webp` | 12. Scenarios | Done |
+| 8 | `ch01_flow.webp` | 1. Overview, section 2 | Done |
 
 ## 1. cover.webp
 
@@ -66,3 +67,7 @@ Shared style line (end of every prompt):
 ## 7. ch12_automation.webp
 
 > Concept of automation: on the left a smoke sensor icon and a card reader, in the middle a glowing arrow through a gear, on the right a speed gate with open glass flaps, a siren and a warning light. The installer stands below the composition and presents it with one hand, like a teacher at a board. Beside the gate, an anime-style woman employee in a manteau and headscarf walks through the open flaps. Clean infographic composition. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## 8. ch01_flow.webp
+
+> One continuous scene that shows how an access-control system works, read from left to right: (1) an anime-style woman employee in a manteau and headscarf holds her card to the reader on a speed gate; (2) a soft glowing blue light trail runs from the reader down through a floor cable to a small control board in an open wall cabinet; (3) a small glowing checkmark shield floats above the board as the decision; (4) the glass flaps of the gate open and she walks through smiling; (5) a thin glowing line continues from the cabinet up to a small security room with a large wall monitor showing an abstract event list with a green row, where an anime-style security guard in a dark uniform sits and nods. The installer stands near the cabinet and watches with a satisfied look. 16:9. + gate line + character line + Iranian setting line + shared style line
