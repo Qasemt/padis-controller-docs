@@ -45,6 +45,10 @@ Shared style line (end of every prompt):
 | 12 | `ch10_cards.webp` | 10. Users and cards | Done |
 | 13 | `ch05_first_boot.webp` | 5. First boot | Done |
 | 14 | `ch15_troubleshooting.webp` | 15. Troubleshooting | Done |
+| 15 | `ch09_interlock.webp` | 9. Interlock | Done |
+| 16 | `ch09_calendar.webp` | 9. Door calendar | Done |
+| 17 | `ch09_mpv.webp` | 9. Multi-person verification | To generate |
+| 18 | `ch09_primer.webp` | 9. Master Access Primer | Done |
 
 ## 1. cover.webp
 
@@ -101,3 +105,19 @@ Shared style line (end of every prompt):
 ## ch15_troubleshooting.webp
 
 > The installer kneels beside one speed gate whose reader glows red, checks the cables in its open side panel with a multimeter, and has a laptop on the floor that shows an abstract event list with one red row. A thought bubble with a magnifying glass icon floats above the installer. Calm problem-solving mood, not stressful. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch09_interlock.webp
+
+> Concept of an interlock (airlock) in front of a clean room: a short glass corridor with two glass doors in a row. The outer door stands open with a green light above it, and an anime-style woman lab worker in a white lab coat over a manteau and headscarf walks in. The inner door is closed with a red light above it and a small red lock icon floating beside it. The installer stands outside the corridor and points at the two lights with a friendly smile. Only one door can be open at a time. No speed gates in this image. 16:9. + character line + Iranian setting line + shared style line
+
+## ch09_calendar.webp
+
+> Split scene of the same building entrance with the row of speed gates, divided by a soft vertical line. Left half, morning: bright daylight in the windows, a wall clock without numbers, all glass flaps stand open and anime-style employees, women in manteaus and headscarves and men in shirts, walk through freely without cards. Right half, night: dark blue windows with a crescent moon, all flaps closed with red lights, only one manager in a suit taps a card and a single gate opens. The installer stands in the middle on the dividing line and presents both halves with open hands. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch09_mpv.webp
+
+> Concept of two-person verification at one speed gate in front of a secure room: an anime-style woman manager in a manteau and headscarf and an anime-style male security guard in a dark uniform tap their cards on the two sides of the same reader at the same moment; two small checkmark icons float above them and join into one green shield; a small hourglass icon shows the short time window. The glass flaps start to open. The installer stands at the side and gives a thumbs up. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch09_primer.webp
+
+> Early morning at a warehouse entrance with one speed gate: an anime-style male supervisor in a work vest over a shirt taps a special gold card on the reader first, and a soft gold glow spreads over the gate as it becomes ready. Behind a short line, anime-style workers, women in manteaus and headscarves and men in work jackets, wait with their cards and smile because now they can pass. Warehouse shelves with boxes in the background. The installer stands nearby holding a laptop and nods. 16:9. + gate line + character line + Iranian setting line + shared style line

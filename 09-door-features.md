@@ -31,6 +31,11 @@ title: "9. ویژگی‌های درب"
 در یک گروه Interlock، در هر لحظه فقط **یک** درب باز است. مثال: درب اتاق تمیز و درب پیش‌اتاق آن.
 
 <figure>
+<img src="assets/illustrations/ch09_interlock.webp" alt="پیش‌اتاق اتاق تمیز: درب بیرونی باز با چراغ سبز، درب داخلی بسته با چراغ قرمز" width="100%">
+<figcaption>Interlock در پیش‌اتاق: تا درب بیرونی باز است، درب داخلی باز نمی‌شود.</figcaption>
+</figure>
+
+<figure>
 {% include diagrams/interlock.svg %}
 <figcaption>Interlock: وقتی درب 2 باز است، درب 3 باز نمی‌شود.</figcaption>
 </figure>
@@ -149,6 +154,11 @@ Anti-passback ترتیب ورود و خروج را کنترل می‌کند. ف�
 تقویم درب، درب را در ساعت‌های مشخص باز یا بسته نگه می‌دارد. اول تقویم‌ها را بسازید. فصل [10. کاربر، کارت و قوانین دسترسی](10-users-access.md) را ببینید.
 
 <figure>
+<img src="assets/illustrations/ch09_calendar.webp" alt="روز: گیت‌ها باز و افراد بدون کارت عبور می‌کنند. شب: گیت‌ها بسته و فقط مدیر با کارت عبور می‌کند" width="100%">
+<figcaption>چپ: حالت باز در ساعت کاری. راست: حالت بسته در شب، فقط برای گروه انتخاب‌شده.</figcaption>
+</figure>
+
+<figure>
 <img src="assets/screenshots/ch09/door2_calendar.webp" alt="زبانه‌ی Calendar درب" width="85%">
 <figcaption>زبانه‌ی Calendar در صفحه‌ی درب.</figcaption>
 </figure>
@@ -202,6 +212,11 @@ Anti-passback ترتیب ورود و خروج را کنترل می‌کند. ف�
 ## 6. Master Access Primer
 
 با Master Access Primer، درب اول باید با کارت یک «مدیر» آماده (Prime) شود. بعد از آن، بقیه‌ی کاربران با کارت خود وارد می‌شوند. مثال: درب انبار که تا رسیدن سرپرست بسته است.
+
+<figure>
+<img src="assets/illustrations/ch09_primer.webp" alt="سرپرست اول کارت می‌زند و کارگرها پشت او منتظرند" width="100%">
+<figcaption>Master Access Primer: اول سرپرست کارت می‌زند. بعد از آن، کارگرها وارد می‌شوند.</figcaption>
+</figure>
 
 <figure>
 <img src="assets/screenshots/ch09/door2_master_access_primer.webp" alt="زبانه‌ی Master Access Primer درب" width="85%">
