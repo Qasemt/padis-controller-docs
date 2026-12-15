@@ -39,6 +39,12 @@ Shared style line (end of every prompt):
 | 6 | `ch12_emergency.webp` | 12. Scenarios | Done |
 | 7 | `ch12_automation.webp` | 12. Scenarios | Done |
 | 8 | `ch01_flow.webp` | 1. Overview, section 2 | Done |
+| 9 | `ch13_handover.webp` | 13. Handover | Done |
+| 10 | `ch03_mounting.webp` | 3. Mounting | Done |
+| 11 | `ch09_antipassback.webp` | 9. Anti-passback | Done |
+| 12 | `ch10_cards.webp` | 10. Users and cards | Done |
+| 13 | `ch05_first_boot.webp` | 5. First boot | Done |
+| 14 | `ch15_troubleshooting.webp` | 15. Troubleshooting | Done |
 
 ## 1. cover.webp
 
@@ -71,3 +77,27 @@ Shared style line (end of every prompt):
 ## 8. ch01_flow.webp
 
 > One continuous scene that shows how an access-control system works, read from left to right: (1) an anime-style woman employee in a manteau and headscarf holds her card to the reader on a speed gate; (2) a soft glowing blue light trail runs from the reader down through a floor cable to a small control board in an open wall cabinet; (3) a small glowing checkmark shield floats above the board as the decision; (4) the glass flaps of the gate open and she walks through smiling; (5) a thin glowing line continues from the cabinet up to a small security room with a large wall monitor showing an abstract event list with a green row, where an anime-style security guard in a dark uniform sits and nods. The installer stands near the cabinet and watches with a satisfied look. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch13_handover.webp
+
+> The installer hands over the finished system to the building manager in the entrance lobby: they stand beside the row of speed gates, the installer shows a laptop with an abstract dashboard, and the manager, a middle-aged Iranian man in a suit, signs a blank paper form on a clipboard and smiles. A woman employee in a manteau and headscarf passes through a gate in the background. Warm feeling of a job well done. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch03_mounting.webp
+
+> The installer mounts a small gray metal control cabinet on a wall beside the row of speed gates: the installer holds a spirit level on top of the cabinet, a drill and wall plugs lie on a small step, cable trunking runs from the cabinet down to a floor duct that goes to the gates. The cabinet is closed. Clean, careful work. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch09_antipassback.webp
+
+> Concept of anti-passback at a speed gate: an anime-style man in a shirt has just walked through the gate and tries to pass his card back over the gate to a friend waiting outside; the gate reader on the friend's side glows red, a small red cross icon floats above it and the glass flaps stay closed. The installer stands at the side and shakes a finger with a friendly smile, as a gentle warning. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch10_cards.webp
+
+> At a reception desk near the speed gates, the installer gives a new white access card to a new anime-style woman employee in a manteau and headscarf; a laptop on the desk shows an abstract user form, and a small desktop card reader sits next to it. Both smile. Friendly, welcoming mood. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch05_first_boot.webp
+
+> The installer stands at the open control cabinet beside the speed gates, connects a network cable from the cabinet to a laptop, and looks at the laptop screen that shows an abstract login page with two empty fields and a button. Small green and blue LEDs glow on the board inside the cabinet. Moment of the first start, calm and focused. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch15_troubleshooting.webp
+
+> The installer kneels beside one speed gate whose reader glows red, checks the cables in its open side panel with a multimeter, and has a laptop on the floor that shows an abstract event list with one red row. A thought bubble with a magnifying glass icon floats above the installer. Calm problem-solving mood, not stressful. 16:9. + gate line + character line + Iranian setting line + shared style line

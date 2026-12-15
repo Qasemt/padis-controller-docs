@@ -80,6 +80,11 @@ title: "9. ویژگی‌های درب"
 
 ## 3. Anti-passback
 
+<figure>
+<img src="assets/illustrations/ch09_antipassback.webp" alt="فردی کارت را از روی گیت به دوستش می‌دهد و گیت رد می‌کند" width="100%">
+<figcaption>Anti-passback: کارتی که برای ورود استفاده شده، تا خروج دوباره برای ورود کار نمی‌کند.</figcaption>
+</figure>
+
 Anti-passback ترتیب ورود و خروج را کنترل می‌کند. فردی که وارد شده است، باید قبل از ورود دوباره خارج شود. با این کار، یک کارت را نمی‌توان برای نفر دوم از روی درب برگرداند.
 
 <figure>
