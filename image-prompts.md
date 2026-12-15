@@ -47,7 +47,7 @@ Shared style line (end of every prompt):
 | 14 | `ch15_troubleshooting.webp` | 15. Troubleshooting | Done |
 | 15 | `ch09_interlock.webp` | 9. Interlock | Done |
 | 16 | `ch09_calendar.webp` | 9. Door calendar | Done |
-| 17 | `ch09_mpv.webp` | 9. Multi-person verification | To generate |
+| 17 | `ch09_mpv.webp` | 9. Multi-person verification | Done |
 | 18 | `ch09_primer.webp` | 9. Master Access Primer | Done |
 
 ## 1. cover.webp
