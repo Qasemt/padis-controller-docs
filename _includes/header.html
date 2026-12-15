@@ -1,6 +1,9 @@
 <header class="site-header" role="banner">
     <div class="wrapper">
         <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+        <form class="header-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+            <input type="search" name="q" placeholder="جست‌وجو در راهنما…" aria-label="جست‌وجو در راهنما">
+        </form>
         <span class="site-version">نسخه‌ی نرم‌افزار {{ site.app_version }}</span>
     </div>
 </header>

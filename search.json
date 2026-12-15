@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- comment -%}
+Search index of every chapter. A page may arrive here as raw Markdown or as
+rendered HTML (it depends on the render order), so headings are marked with
+@@Hn@@ ... @@/H@@ before the HTML is stripped; search.js reads both forms.
+{%- endcomment -%}
+[
+{%- assign docs = site.pages | where_exp: "p", "p.name contains '.md'" | sort: "name" -%}
+{%- assign first = true -%}
+{%- for p in docs -%}
+  {%- if p.url == "/search.html" -%}{%- continue -%}{%- endif -%}
+  {%- capture body -%}{{ p.content | replace: "<h1", "@@H1@@<h1" | replace: "</h1>", "@@/H@@</h1>" | replace: "<h2", "@@H2@@<h2" | replace: "</h2>", "@@/H@@</h2>" | replace: "<h3", "@@H3@@<h3" | replace: "</h3>", "@@/H@@</h3>" | strip_html }}{%- endcapture -%}
+  {%- unless first -%},{%- endunless -%}
+  {%- assign first = false %}
+{"title": {{ p.title | default: site.title | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "body": {{ body | jsonify }}}
+{%- endfor %}
+]

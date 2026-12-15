@@ -12,6 +12,8 @@ title: "راهنمای نصب Padis Controller"
 
 <div class="callout note" markdown="1">
 **نکته:** فصل‌ها را به ترتیب انجام دهید. هر فصل به فصل قبلی وابسته است.
+
+برای پیدا کردن یک موضوع، از کادر **جست‌وجو** بالای صفحه استفاده کنید. مثال: `IP RST`، `Wiegand`، `FAILED_INVALID_USER`.
 </div>
 
 ---
