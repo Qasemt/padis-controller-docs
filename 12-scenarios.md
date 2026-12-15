@@ -12,6 +12,11 @@ title: "12. سناریوها"
 
 ## 1. سناریو چیست
 
+<figure>
+<img src="assets/illustrations/ch12_automation.webp" alt="راه‌انداز، سناریو و اقدام‌ها" width="100%">
+<figcaption>سناریو: یک رویداد، یک قانون، چند اقدام.</figcaption>
+</figure>
+
 هر سناریو سه بخش دارد:
 
 1. **راه‌انداز**: رویدادی که سناریو را شروع می‌کند.
@@ -207,6 +212,11 @@ title: "12. سناریوها"
 ---
 
 ## 6. حالت اضطراری حریق و دود
+
+<figure>
+<img src="assets/illustrations/ch12_emergency.webp" alt="گیت‌های باز در حالت اضطراری و خروج آرام افراد" width="100%">
+<figcaption>در حالت اضطراری حریق یا دود، گیت‌ها باز می‌شوند و افراد بدون کارت خارج می‌شوند.</figcaption>
+</figure>
 
 اگر یکی از شرط‌های سناریو یک GPIO از نوع **Fire Detector** یا **Smoke Detector** باشد، سناریو **اضطراری** می‌شود:
 

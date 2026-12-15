@@ -8,6 +8,11 @@ title: "8. تعریف Device، Door، رله، GPIO و ریدر"
 
 ---
 
+<figure>
+<img src="assets/illustrations/ch08_config.webp" alt="نصاب با لپ‌تاپ کنار تابلوی برد" width="100%">
+<figcaption>تعریف سخت‌افزار در صفحه‌ی وب، بعد از سیم‌کشی.</figcaption>
+</figure>
+
 ## 1. مفهوم‌ها
 
 | مفهوم | شرح |

@@ -2,49 +2,67 @@
 
 Prompts for the concept illustrations. Not published on the site.
 
-Rules for every prompt:
-- Same style for all images, so the guide looks like one set.
-- "no text, no labels, no logos" — add Persian labels later, never let the AI write text.
-- Output 16:9 (cover 3:4), PNG, then convert to WebP and save in `assets/illustrations/`.
+Padis Controller is installed mostly in access-control gates (speed gates / turnstiles) at building and
+factory entrances, and only rarely on room doors (labs, secure rooms). The images show gates, not office doors.
 
-Shared style line (append to every prompt):
+Rules for every prompt:
+- Same style, same gate and same installer in all images, so the guide looks like one set.
+- People and setting have an Iranian look (Iranian setting line) — the customers are in Iran.
+- "no text, no labels, no logos" — add Persian labels later, never let the AI write text.
+- Never use an AI image as a wiring reference; wiring is only in the SVG diagrams.
+- Output 16:9 (cover 3:4), PNG, then convert to WebP and save in `assets/illustrations/`.
+- Generate image 2 first; give it as a reference image for the others (same installer, same gate).
+
+Gate line (in every prompt):
+
+> The gates are the same in every image: waist-high brushed stainless steel speed gates with clear glass swing flaps, a dark top panel with a glowing blue card reader area and small green/red direction lights.
+
+Character line (in every prompt with the installer):
+
+> The installer is the same anime-style character in every image: a friendly young Iranian technician with short black hair, a short neat dark beard and warm olive skin, navy blue work jacket with light blue trim, gray trousers, a tool belt and a blank ID badge, drawn with clean cel shading that matches the flat vector scene.
+
+Iranian setting line (in every prompt, after the character line):
+
+> Iranian look and feel: the people are anime-style Iranians with dark hair and warm skin tones; women wear a modest office outfit with a headscarf (rusari or maghnae) and a long coat (manteau), men wear shirts and trousers or a jacket. Subtle Persian architectural touches such as a wall with turquoise and blue girih tile patterns or a Persian arch shape in the background. Respectful, everyday, professional mood. No calligraphy, no lettering, no flags, no religious or political symbols.
+
+Shared style line (end of every prompt):
 
 > Flat vector illustration, clean isometric view, soft blue (#2f81f7) and white palette with light gray accents, smooth gradients, minimal details, white background, no text, no labels, no logos, no watermark.
 
 | # | File | Chapter | Status |
 |---|---|---|---|
-| 1 | `cover.webp` | Cover / index | To generate |
-| 2 | `ch01_system.webp` | 1. Overview | To generate |
-| 3 | `ch02_tools.webp` | 2. Safety and tools | To generate |
-| 4 | `ch04_door_setup.webp` | 4. Wiring | To generate |
-| 5 | `ch08_config.webp` | 8. Devices | To generate |
-| 6 | `ch12_fire.webp` | 12. Scenarios | To generate |
-| 7 | `ch12_automation.webp` | 12. Scenarios | To generate |
+| 1 | `cover.webp` | Cover / index | Done |
+| 2 | `ch01_system.webp` | 1. Overview | Done |
+| 3 | `ch02_tools.webp` | 2. Safety and tools | Done |
+| 4 | `ch04_gate_setup.webp` | 4. Wiring | Done |
+| 5 | `ch08_config.webp` | 8. Devices | Done |
+| 6 | `ch12_emergency.webp` | 12. Scenarios | Done |
+| 7 | `ch12_automation.webp` | 12. Scenarios | Done |
 
 ## 1. cover.webp
 
-> A modern building entrance at dusk with glass doors, a wall-mounted RFID card reader glowing softly beside the door, and a small control cabinet on the wall. Abstract blue network lines connect the reader, the door and the cabinet. Calm, professional, high-tech mood. Portrait 3:4. + shared style line
+> The entrance lobby of a modern office building in the morning: a row of four speed gates, anime-style employees walking through, one of them holding a card to a gate reader while its glass flaps open. Abstract blue network lines run from the gates to a small control cabinet on the side wall. Calm, professional, high-tech mood. Portrait 3:4. + gate line + Iranian setting line + shared style line
 
 ## 2. ch01_system.webp
 
-> A small electronic access-control board in an open wall cabinet, connected by neat cables to three office doors. Each door has a card reader, a magnetic lock on the top frame and an exit push button. A laptop on a desk shows a web dashboard with abstract shapes only. 16:9. + shared style line
+> Overview of an access-control system at a building entrance: a row of three speed gates, neat cables run under the floor to a small control board in an open wall cabinet beside the gates. The installer stands beside the cabinet and points at the board; an anime-style employee holds a card to one gate reader and its glass flaps open. A laptop on a reception desk shows a web dashboard with abstract shapes only. 16:9. + gate line + character line + Iranian setting line + shared style line
 
 ## 3. ch02_tools.webp
 
-> Top-down flat lay of installer tools on a light surface: digital multimeter, wire stripper, small screwdrivers, cable ties, a coil of multi-core cable, ferrule crimper, a laptop and a network cable. Organized, tidy layout. 16:9. + shared style line
+> The installer kneels next to one speed gate whose side cover is removed and set aside, with an open toolbox on the floor. Tools are laid out neatly on a mat: digital multimeter, wire stripper, small screwdrivers, cable ties, a coil of multi-core cable, ferrule crimper, a laptop and a network cable. The installer wears safety glasses and checks the multimeter. In the background, two anime-style employees, a woman in a manteau and headscarf and a man in a shirt, pass through the other gates with their cards. 16:9. + gate line + character line + Iranian setting line + shared style line
 
-## 4. ch04_door_setup.webp
+## 4. ch04_gate_setup.webp
 
-> Front view of a single office door with all access-control parts installed: electromagnetic lock on the top of the frame, magnetic door contact sensor at the top corner, RFID card reader beside the door handle on the outside wall, green exit push button on the inside wall, a small siren above the door. Thin cables run inside the wall to a control box. 16:9. + shared style line
+> Close side view of a single speed gate with its side cover open, showing its inside in a simple, schematic way: a card reader under the top panel on each side (entry and exit), passage sensor beams across the lane, the motor of the glass flap, and a bundle of cables that goes down into a floor duct toward a small control box on a nearby wall. The installer crouches beside it and points at the cable bundle, looking satisfied. A woman employee in a manteau and headscarf stands behind a small yellow safety stand at a polite distance and waits, holding her card. 16:9. + gate line + character line + Iranian setting line + shared style line
 
 ## 5. ch08_config.webp
 
-> An installer holding a laptop in front of a wall-mounted control cabinet. The laptop screen shows an abstract configuration page with toggles and lists (no readable text). A cable connects the laptop to the cabinet. 16:9. + shared style line
+> The installer stands next to a row of speed gates, holds a laptop and smiles while looking at the screen. The laptop screen shows an abstract configuration page with toggles and lists (no readable text). A network cable connects the laptop to a small wall-mounted control cabinet beside the gates. An anime-style woman employee in a manteau and headscarf holds her card to a gate reader and the glass flaps open; she smiles at the installer. 16:9. + gate line + character line + Iranian setting line + shared style line
 
-## 6. ch12_fire.webp
+## 6. ch12_emergency.webp
 
-> Emergency scene in an office corridor: a ceiling smoke detector with a red light, several doors standing open, people walking calmly toward an exit, soft red emergency light. Safe and orderly mood, not frightening. 16:9. + shared style line
+> Emergency evacuation in a building entrance lobby: a ceiling smoke detector with a red light, all speed gates with their glass flaps fully open, anime-style employees walking calmly out through the open gates toward the exit doors, the installer at the side guiding them with an open hand. Soft red emergency light. Safe and orderly mood, not frightening, no fire or smoke shown. 16:9. + gate line + character line + Iranian setting line + shared style line
 
 ## 7. ch12_automation.webp
 
-> Concept of automation: on the left a sensor icon and a card reader, in the middle a glowing arrow through a gear, on the right an opening door, a siren and a light bulb. Clean infographic composition, icons only. 16:9. + shared style line
+> Concept of automation: on the left a smoke sensor icon and a card reader, in the middle a glowing arrow through a gear, on the right a speed gate with open glass flaps, a siren and a warning light. The installer stands below the composition and presents it with one hand, like a teacher at a board. Beside the gate, an anime-style woman employee in a manteau and headscarf walks through the open flaps. Clean infographic composition. 16:9. + gate line + character line + Iranian setting line + shared style line
