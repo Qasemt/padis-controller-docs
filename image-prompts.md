@@ -49,6 +49,11 @@ Shared style line (end of every prompt):
 | 16 | `ch09_calendar.webp` | 9. Door calendar | Done |
 | 17 | `ch09_mpv.webp` | 9. Multi-person verification | Done |
 | 18 | `ch09_primer.webp` | 9. Master Access Primer | Done |
+| 19 | `ch11_time_limit.webp` | 11. Time limitation | Done |
+| 20 | `ch11_attendance.webp` | 11. Attendance limit | Done |
+| 21 | `ch07_bench.webp` | 7. Hardware bench | Done |
+| 22 | `ch06_license.webp` | 6. License | Done |
+| 23 | `ch14_backup.webp` | 14. Backup | Done |
 
 ## 1. cover.webp
 
@@ -121,3 +126,23 @@ Shared style line (end of every prompt):
 ## ch09_primer.webp
 
 > Early morning at a warehouse entrance with one speed gate: an anime-style male supervisor in a work vest over a shirt taps a special gold card on the reader first, and a soft gold glow spreads over the gate as it becomes ready. Behind a short line, anime-style workers, women in manteaus and headscarves and men in work jackets, wait with their cards and smile because now they can pass. Warehouse shelves with boxes in the background. The installer stands nearby holding a laptop and nods. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch11_time_limit.webp
+
+> An anime-style man employee in a jacket, pulling a small travel suitcase, holds his card to a speed gate reader; the reader glows red and the glass flaps stay closed. Above the gate floats a simple calendar icon with a block of days crossed out in red, meaning a blocked period (he is on leave). The installer stands at the side and explains with an open hand, friendly and calm. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch11_attendance.webp
+
+> A contractor, an anime-style man in a hard hat and a high-visibility vest, at a speed gate, shown three times in one wide scene from left to right like a short story: first he passes with a green light and above him float three empty circles with one filled; then he passes again with two circles filled; finally all three circles are filled and the reader glows red and the flaps stay closed. The circles are plain shapes without any digits. The installer watches from the side and nods. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch07_bench.webp
+
+> A tidy workshop bench: the installer sits at the bench and tests a small bare electronic controller board connected to a laptop with a cable; small green LEDs glow on the board, a card reader and a push button lie next to it connected with short wires, and the laptop screen shows an abstract checklist with green checkmarks. A desk lamp and a few tools. Focused, calm mood, before the installation on site. No speed gates in this image. 16:9. + character line + Iranian setting line + shared style line
+
+## ch06_license.webp
+
+> Concept of license activation in three steps from left to right connected by soft arrows: (1) the installer holds a laptop whose screen shows a large fingerprint icon; (2) a paper envelope icon flies to a small office desk where an anime-style woman vendor in a manteau and headscarf sends back a glowing key-shaped file icon; (3) the wall-mounted control cabinet beside the speed gates shows a padlock that opens with a green glow. Clean infographic composition. 16:9. + gate line + character line + Iranian setting line + shared style line
+
+## ch14_backup.webp
+
+> The installer stands at the open control cabinet beside the speed gates, holding a laptop connected by a network cable; a glowing folder icon with a small shield flies from the cabinet into the laptop, and a second copy of the folder icon goes into a USB flash drive in the installer's hand. Calm, safe mood. 16:9. + gate line + character line + Iranian setting line + shared style line
