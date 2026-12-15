@@ -41,7 +41,9 @@
 
   function termPattern(term) {
     var chars = Array.from(term.replace(/[‌ً-ٰٟ]/g, ""));
-    return chars.map(charClass).join("‌?");
+    var pattern = chars.map(charClass).join("‌?");
+    // A Latin term matches at the start of a word only: "IP" must not match "DIP".
+    return /^[A-Za-z0-9]/.test(chars[0] || "") ? "(?<![A-Za-z0-9_])" + pattern : pattern;
   }
 
   function terms(query) {
@@ -50,6 +52,7 @@
 
   function cleanText(text) {
     return text
+      .replace(/@@SVG@@[\s\S]*?@@\/SVG@@/g, " ")    // labels of inline SVG diagrams
       .replace(/\{%[\s\S]*?%\}/g, " ")              // Liquid tags of raw Markdown
       .replace(/<!--[\s\S]*?-->/g, " ")             // HTML comments (TODO notes)
       .replace(/<[^>]+>/g, " ")                     // tags left in raw Markdown
