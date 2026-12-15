@@ -1,0 +1,49 @@
+<svg class="diagram" viewBox="0 0 900 400" role="img" aria-label="سیم‌کشی قفل و آژیر به رله" style="direction:ltr;font-family:Vazirmatn,Tahoma,sans-serif;max-width:900px;width:100%;height:auto">
+<g font-size="13">
+<!-- Panel 1: maglock, fail-safe -->
+<text style="direction:rtl;unicode-bidi:embed" x="150" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">قفل مغناطیسی (Fail-Safe)</text>
+<rect x="30" y="50" width="110" height="90" rx="6" fill="#dbeafe" stroke="#2f81f7"/>
+<g fill="#0b2a55"><text x="45" y="75">NC</text><text x="45" y="100">COM</text><text x="45" y="125">NO</text></g>
+<text x="85" y="160" text-anchor="middle" fill="currentColor">RELAY 1</text>
+<rect x="190" y="200" width="90" height="60" rx="6" fill="#fde2e1" stroke="#da3633"/>
+<text style="direction:rtl;unicode-bidi:embed" x="235" y="225" text-anchor="middle" fill="#5c1210">منبع قفل</text><text x="210" y="250" fill="#5c1210">+</text><text x="255" y="250" fill="#5c1210">−</text>
+<rect x="160" y="300" width="130" height="56" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
+<text style="direction:rtl;unicode-bidi:embed" x="225" y="333" text-anchor="middle" fill="#1f2937">قفل مغناطیسی</text>
+<g stroke-width="3" fill="none">
+<path d="M140,96 L212,96 L212,200" stroke="#dc2626"/>
+<path d="M140,71 L170,71 L170,300" stroke="#dc2626"/>
+<path d="M258,260 L258,300" stroke="#111827"/>
+</g>
+<text style="direction:rtl;unicode-bidi:embed" x="150" y="385" text-anchor="middle" fill="currentColor">COM و NC: بدون فرمان، قفل برق دارد.</text>
+<!-- Panel 2: strike, fail-secure -->
+<text style="direction:rtl;unicode-bidi:embed" x="450" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">قفل برقی زبانه‌ای (Fail-Secure)</text>
+<rect x="330" y="50" width="110" height="90" rx="6" fill="#dbeafe" stroke="#2f81f7"/>
+<g fill="#0b2a55"><text x="345" y="75">NC</text><text x="345" y="100">COM</text><text x="345" y="125">NO</text></g>
+<text x="385" y="160" text-anchor="middle" fill="currentColor">RELAY 1</text>
+<rect x="490" y="200" width="90" height="60" rx="6" fill="#fde2e1" stroke="#da3633"/>
+<text style="direction:rtl;unicode-bidi:embed" x="535" y="225" text-anchor="middle" fill="#5c1210">منبع قفل</text><text x="510" y="250" fill="#5c1210">+</text><text x="555" y="250" fill="#5c1210">−</text>
+<rect x="460" y="300" width="130" height="56" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
+<text style="direction:rtl;unicode-bidi:embed" x="525" y="333" text-anchor="middle" fill="#1f2937">قفل زبانه‌ای</text>
+<g stroke-width="3" fill="none">
+<path d="M440,96 L512,96 L512,200" stroke="#dc2626"/>
+<path d="M440,121 L470,121 L470,300" stroke="#dc2626"/>
+<path d="M558,260 L558,300" stroke="#111827"/>
+</g>
+<text style="direction:rtl;unicode-bidi:embed" x="450" y="385" text-anchor="middle" fill="currentColor">COM و NO: فقط هنگام باز شدن برق دارد.</text>
+<!-- Panel 3: siren -->
+<text style="direction:rtl;unicode-bidi:embed" x="750" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">آژیر</text>
+<rect x="630" y="50" width="110" height="90" rx="6" fill="#dbeafe" stroke="#2f81f7"/>
+<g fill="#0b2a55"><text x="645" y="75">NC</text><text x="645" y="100">COM</text><text x="645" y="125">NO</text></g>
+<text x="685" y="160" text-anchor="middle" fill="currentColor">RELAY 2</text>
+<rect x="790" y="200" width="90" height="60" rx="6" fill="#fde2e1" stroke="#da3633"/>
+<text style="direction:rtl;unicode-bidi:embed" x="835" y="225" text-anchor="middle" fill="#5c1210">منبع</text><text x="810" y="250" fill="#5c1210">+</text><text x="855" y="250" fill="#5c1210">−</text>
+<rect x="760" y="300" width="130" height="56" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
+<text style="direction:rtl;unicode-bidi:embed" x="825" y="333" text-anchor="middle" fill="#1f2937">آژیر</text>
+<g stroke-width="3" fill="none">
+<path d="M740,96 L812,96 L812,200" stroke="#dc2626"/>
+<path d="M740,121 L770,121 L770,300" stroke="#dc2626"/>
+<path d="M858,260 L858,300" stroke="#111827"/>
+</g>
+<text style="direction:rtl;unicode-bidi:embed" x="750" y="385" text-anchor="middle" fill="currentColor">COM و NO</text>
+</g>
+</svg>
